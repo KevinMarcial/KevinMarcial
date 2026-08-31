@@ -20,7 +20,7 @@
 
 ### 📂 Featured Projects
 
-- 🏦 **Banca Móvil**
+- 🏦 **Banca Móvil** (https://github.com/KevinMarcial/banjoco)
 - 🗺️ **Mapa Zona Norte — Estado de México**
 
 ### 🎯 Career Goal
