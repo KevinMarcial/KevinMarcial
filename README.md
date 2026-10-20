@@ -2,32 +2,32 @@
 
 🎓 Estudiante de **5.º semestre de Ingeniería en Sistemas Computacionales** en el **Tecnológico de Estudios Superiores de Jocotitlán (TESJo)**.
 
-💻 Enfocado en **Software Development**, resolución de problemas y creación de soluciones tecnológicas.
+Enfocado en **Software Development**, resolución de problemas y creación de soluciones tecnológicas.
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
-- ☕ **Java**
-- 🧩 **Programación Orientada a Objetos**
-- 🗄️ **Bases de Datos & SQL**
-- 📱 **Android Studio**
-- 🔧 **Git & GitHub**
+-  **Java**
+-  **Programación Orientada a Objetos**
+-  **Bases de Datos & SQL**
+-  **Android Studio**
+-  **Git & GitHub**
 
-### 🚀 Currently Learning
+###  Currently Learning
 
-- 📚 Desarrollo de software
-- 💻 Nuevas tecnologías y herramientas
-- 🌎 Inglés en constante aprendizaje
+-  Desarrollo de software
+-  Nuevas tecnologías y herramientas
+-  Inglés en constante aprendizaje
 
-### 📂 Featured Projects
+###  Featured Projects
 
-- 🏦 **Banca Móvil** (https://github.com/KevinMarcial/banjoco)
-- 🗺️ **Mapa Zona Norte — Estado de México**
+-  **Banca Móvil** (https://github.com/KevinMarcial/banjoco)
+-  **Granja El Roble** 
 
-### 🎯 Career Goal
+###  Career Goal
 
 Transformar conocimientos académicos en **soluciones tecnológicas prácticas** y continuar desarrollándome profesionalmente en el área de **Software Development**.
 
-### 📫 Contact
+###  Contact
 
 📧 [kevinmarcial20@icloud.com](mailto:kevinmarcial20@icloud.com)
 
